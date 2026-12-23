@@ -35,9 +35,9 @@ export function RecoveryRing({ indice, tamano = 124 }: { indice: number; tamano?
           strokeWidth={grosor}
           fill="none"
           strokeLinecap="round"
-          strokeDasharray={`${circunferencia * progreso} ${circunferencia}`}
+          strokeDasharray={[circunferencia * progreso, circunferencia]}
           rotation={-90}
-          origin={`${tamano / 2}, ${tamano / 2}`}
+          origin={[tamano / 2, tamano / 2]}
         />
       </Svg>
       <View style={styles.center}>
