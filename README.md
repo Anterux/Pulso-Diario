@@ -93,19 +93,6 @@ Otros comandos: `npm.cmd run android` (abre en emulador si tuvieras uno),
 4. **Notificaciones reales** (matutina/reactiva/nocturna): también requieren
    development build; hoy son preferencias guardadas.
 
-## Publicar en GitHub (cuando tú quieras)
-
-```powershell
-# 1) Crea un repo vacío en github.com (nombre sugerido: pulso-diario, público u privado)
-git remote add origin https://github.com/TU_USUARIO/pulso-diario.git
-git add -A
-git commit -m "Pulso Diario MVP v1: Expo + motor de recuperación local-first"
-git branch -M main
-git push -u origin main
-```
-
-Verifica antes de pushear que `.env` no está en el commit (`git status`).
-
 ## Licencia
 
 Ver `LICENSE`. Proyecto personal/open source: clónalo y conecta tu propia
